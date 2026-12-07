@@ -1,0 +1,6 @@
+﻿Commands:
+curl.exe -s "https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/14285" | ConvertFrom-Json | ForEach-Object { $_.head.repo.full_name }
+
+Terminal Output:
+PS C:\Users\Sriapoorva\mcino-Introduction-to-Git-and-GitHub> curl.exe -s "https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/14285" | ConvertFrom-Json | ForEach-Object { $_.head.repo.full_name }
+tempallisriakshitha-ui/mcino-Introduction-to-Git-and-GitHub
