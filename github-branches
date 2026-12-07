@@ -1,10 +1,8 @@
 ﻿Command:
-git branch -a
+git branch -v
 
 Terminal Output:
-PS C:\Users\Sriapoorva\mcino-Introduction-to-Git-and-GitHub> git branch -a
-  bug-fix-typo
-* main
-  remotes/origin/HEAD -> origin/main
-  remotes/origin/bug-fix-typo
-  remotes/origin/main
+PS C:\Users\Sriapoorva\mcino-Introduction-to-Git-and-GitHub> git branch -v
+  bug-fix-revert 2e06855 Add GitHub branches output
+  bug-fix-typo   49ec49e Fix typo in README
+* main           2e06855 Add GitHub branches output
